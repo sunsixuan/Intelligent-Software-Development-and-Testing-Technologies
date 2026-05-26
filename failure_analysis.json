@@ -1,0 +1,434 @@
+[
+  {
+    "pr_number": 15548,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "[error] Label check failed: required 1 of 'breaking', 'security', 'feature', 'bug', 'refactor', 'upgrade', 'docs', 'lang-all', 'internal', but found 2: 'docs', 'internal'\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 15149,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "ombine â â¬ skipped [required to succeed or be skipped]\nð benchmark â â failure [required to succeed or be skipped]\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 15274,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "itHub labels ...\n##[error] Label check failed: required 1 of 'breaking', 'security', 'feature', 'bug', 'refactor', 'upgrade', 'docs', 'lang-all', 'internal', but found 0.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 15091,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "ombine â â¬ skipped [required to succeed or be skipped]\nð benchmark â â failure [required to succeed or be skipped]\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 15061,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "ombine â â success [required to succeed or be skipped]\nð benchmark â â failure [required to succeed or be skipped]\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 15037,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "itHub labels ...\n##[error] Label check failed: required 1 of 'breaking', 'security', 'feature', 'bug', 'refactor', 'upgrade', 'docs', 'lang-all', 'internal', but found 0.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 15029,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "itHub labels ...\n##[error] Label check failed: required 1 of 'breaking', 'security', 'feature', 'bug', 'refactor', 'upgrade', 'docs', 'lang-all', 'internal', but found 0.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 15031,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "itHub labels ...\n##[error] Label check failed: required 1 of 'breaking', 'security', 'feature', 'bug', 'refactor', 'upgrade', 'docs', 'lang-all', 'internal', but found 0.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 14978,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "itHub labels ...\n##[error] Label check failed: required 1 of 'breaking', 'security', 'feature', 'bug', 'refactor', 'upgrade', 'docs', 'lang-all', 'internal', but found 0.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 36509,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "u can temporarily opt out by setting ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION=true. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/\n"
+  },
+  {
+    "pr_number": 36505,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "u can temporarily opt out by setting ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION=true. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/\n"
+  },
+  {
+    "pr_number": 36504,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "u can temporarily opt out by setting ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION=true. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/\n"
+  },
+  {
+    "pr_number": 36503,
+    "reason": "信心分低于7",
+    "confidence_score": 0.9,
+    "raw_log_snippet": "u can temporarily opt out by setting ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION=true. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/\n"
+  },
+  {
+    "pr_number": 36502,
+    "reason": "信心分低于7",
+    "confidence_score": 0.85,
+    "raw_log_snippet": "u can temporarily opt out by setting ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION=true. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/\n"
+  },
+  {
+    "pr_number": 36047,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "u can temporarily opt out by setting ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION=true. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/\n"
+  },
+  {
+    "pr_number": 52640,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": " retries: 0\n  retry-exempt-status-codes: 400,401,403,404,422\nenv:\n  MILESTONE: 29.5.2\n##[endgroup]\n##[error]Milestone '29.5.2' does not match docker next version '29.5.1'\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 52623,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": " retries: 0\n  retry-exempt-status-codes: 400,401,403,404,422\nenv:\n  MILESTONE: 29.5.1\n##[endgroup]\n##[error]Milestone '29.5.1' does not match docker next version '29.5.0'\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 52423,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "iption, but no changelog label\n##[error]Please add the relevant 'impact/' label to the PR or remove the changelog description\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 52617,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "rsion of toolkit/upload-artifact.\n        For more information, visit the GitHub Artifacts FAQ: https://github.com/actions/toolkit/blob/main/packages/artifact/docs/faq.md\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 52356,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": " retries: 0\n  retry-exempt-status-codes: 400,401,403,404,422\nenv:\n  MILESTONE: 29.5.2\n##[endgroup]\n##[error]Milestone '29.5.2' does not match docker next version '29.5.0'\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 52598,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "th 'windowsLcowDiff does not implement Compare method'\r\n\r\n=== \u001b[31mFAIL\u001b[0m: client TestIntegration/slice=2-4/TestPullZstdImage/worker=dockerd-containerd (unknown)\r\n    run.go:575: Skipped on windows\r"
+  },
+  {
+    "pr_number": 52365,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "on, Sunset',\n      'content-length': '127',\n      'content-security-policy': \"default-src 'none'\",\n      'content-type': 'application/json; charset=utf-8',\n      date: 'Mon, 11 May 2026 14:39:15 GMT',"
+  },
+  {
+    "pr_number": 47103,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "on, Sunset',\n      'content-length': '127',\n      'content-security-policy': \"default-src 'none'\",\n      'content-type': 'application/json; charset=utf-8',\n      date: 'Mon, 11 May 2026 14:45:32 GMT',"
+  },
+  {
+    "pr_number": 52544,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "IVER: 1\r\n  MATRIX_RUNTIME: builtin\r\n  DOCKER_HOST: npipe:////./pipe/docker_engine\r\n##[endgroup]\r\nWaiting for the test daemon to start...\r\nClient:\r\n Version:           25.0.5\r\n API version:       1.44\r"
+  },
+  {
+    "pr_number": 52422,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": " retries: 0\n  retry-exempt-status-codes: 400,401,403,404,422\nenv:\n  MILESTONE: 29.5.0\n##[endgroup]\n##[error]Milestone '29.5.0' does not match docker next version '29.4.2'\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 52222,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "iption, but no changelog label\n##[error]Please add the relevant 'impact/' label to the PR or remove the changelog description\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 52261,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "c96728b2840b9b]\r\n2026-03-29T14:04:56.4807839Z [Information] debug: start commandLine: powershell -Command \"\r\n\t\t$listener = New-Object System.Net.HttpListener\r\n\t\t$listener.Prefixes.Add('http://+:80/')\r"
+  },
+  {
+    "pr_number": 52207,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "ace=eth0 ifi=2 net=bridge nid=a7b4cb6adbd8\ntime=\"2026-03-31T21:31:21.295142252Z\" level=debug msg=\"Bridge port is forwarding\" eid=c1ba2f4c3cd4 ep=brave_boyd net=bridge nid=a7b4cb6adbd8 veth=veth006fc18"
+  },
+  {
+    "pr_number": 52200,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "ecret source: None\r\nPrepare workflow directory\r\nPrepare all required actions\r\nGetting action download info\r\n##[error]Unable to resolve action `codecov/codecov-action@v5`, unable to find version `v5`\r\n"
+  },
+  {
+    "pr_number": 52184,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": " 1\u001b[0m\nshell: /usr/bin/bash -e {0}\n##[endgroup]\n##[error]Every PR with an 'impact/*' label should also have an 'area/*' label\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 52040,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": " [Information] debug: event [module=libcontainerd namespace=moby topic=/tasks/create]\r\n2026-03-05T13:48:47.2031792Z [Information] debug: event [topic=/tasks/start module=libcontainerd namespace=moby]\r"
+  },
+  {
+    "pr_number": 51787,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "iption, but no changelog label\n##[error]Please add the relevant 'impact/' label to the PR or remove the changelog description\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 65686,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "lize-insecure option.\n 2026-05-20T12:21:49.787283Z 0 [System] [MY-015018] [Server] MySQL Server Initialization - end.\n 2026-05-20T12:21:49.829301Z 0 [System] [MY-015015] [Server] MySQL Server - start."
+  },
+  {
+    "pr_number": 65592,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "iB  \u001b[32mconda\u001b[0m  https://conda.anaconda.org/conda-forge\n\u001b[32m\u001b[1mmeson\u001b[0m                     1.11.1       pyhcf101f3_0           758.45 KiB  \u001b[32mconda\u001b[0m  https://conda.anaconda.org/conda-forge"
+  },
+  {
+    "pr_number": 65445,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "lize-insecure option.\n 2026-05-02T15:21:07.262409Z 0 [System] [MY-015018] [Server] MySQL Server Initialization - end.\n 2026-05-02T15:21:07.302813Z 0 [System] [MY-015015] [Server] MySQL Server - start."
+  },
+  {
+    "pr_number": 64339,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "kspace/.git.path /github/runner_temp/git-credentials-20fc8c6b-d843-4547-bd2d-fb31a5c3d6df.config\n[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path"
+  },
+  {
+    "pr_number": 65624,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "00 [Note] [Entrypoint]: Initializing database files\n 2026-05-13 14:15:03+00:00 [Note] [Entrypoint]: Database files initialized\n 2026-05-13 14:15:03+00:00 [Note] [Entrypoint]: Starting temporary server"
+  },
+  {
+    "pr_number": 65605,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "iB  \u001b[32mconda\u001b[0m  https://conda.anaconda.org/conda-forge\n\u001b[32m\u001b[1mmeson\u001b[0m                     1.11.1       pyhcf101f3_0           758.45 KiB  \u001b[32mconda\u001b[0m  https://conda.anaconda.org/conda-forge"
+  },
+  {
+    "pr_number": 65517,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": ": HTTP 403: Resource not accessible by integration (https://api.github.com/repos/pandas-dev/pandas/actions/caches/4223432066)\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 65522,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": ": HTTP 403: Resource not accessible by integration (https://api.github.com/repos/pandas-dev/pandas/actions/caches/4223533977)\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 65395,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "\n 2026-05-01T14:20:26.822790Z 0 [System] [MY-015015] [Server] MySQL Server - start.\n 2026-05-01T14:20:27.016043Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 9.7.0) starting as process 117"
+  },
+  {
+    "pr_number": 65499,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": ": HTTP 403: Resource not accessible by integration (https://api.github.com/repos/pandas-dev/pandas/actions/caches/4191346285)\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 65410,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "/runner_temp/git-credentials-b06e303e-8411-4a1f-9c49-18ca10f38813.config\n[command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url"
+  },
+  {
+    "pr_number": 65485,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "kspace/.git.path /github/runner_temp/git-credentials-cb8802ea-d1f6-45fb-b658-1a348e5accc4.config\n[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path"
+  },
+  {
+    "pr_number": 65486,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "kspace/.git.path /github/runner_temp/git-credentials-51a45076-f3ce-4488-ad66-9ef853701f11.config\n[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path"
+  },
+  {
+    "pr_number": 65413,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "--show-origin --name-only --get-regexp remote.origin.url\nRemoving credentials config '/home/runner/work/_temp/git-credentials-8b7245e4-1492-47b3-b3b6-43dc895ba3eb.config'\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 65332,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "m] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 9.7.0) initializing of server in progress as process 80\n 2026-04-24T08:31:42.077529Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started."
+  },
+  {
+    "pr_number": 65371,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "49 MiB  \u001b[32mconda\u001b[0m  https://conda.anaconda.org/conda-forge\nbinutils_linux-64                 2.45.1        default_h4852527_102    35.45 KiB  \u001b[32mconda\u001b[0m  https://conda.anaconda.org/conda-forge"
+  },
+  {
+    "pr_number": 65426,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": ": HTTP 403: Resource not accessible by integration (https://api.github.com/repos/pandas-dev/pandas/actions/caches/4073293374)\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 65415,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "-4c4a-9355-e2f46f9a59fb.config\n[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-d023b4de-e330-4c4a-9355-e2f46f9a59fb.config"
+  },
+  {
+    "pr_number": 64831,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "itialization has ended.\n 2026-03-24T23:14:02.218285Z 6 [Warning] [MY-010453] [Server] root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option."
+  },
+  {
+    "pr_number": 65134,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "0:00 [Note] [Entrypoint]: Database files initialized\n 2026-04-24 15:02:51+00:00 [Note] [Entrypoint]: Starting temporary server\n 2026-04-24 15:02:52+00:00 [Note] [Entrypoint]: Temporary server started."
+  },
+  {
+    "pr_number": 65402,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": ": HTTP 403: Resource not accessible by integration (https://api.github.com/repos/pandas-dev/pandas/actions/caches/4024426681)\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 65398,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "-4f72-accc-36b5bd1d80de.config\n[command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-2f006a89-6386-4f72-accc-36b5bd1d80de.config"
+  },
+  {
+    "pr_number": 63773,
+    "reason": "信心分低于7",
+    "confidence_score": 0.95,
+    "raw_log_snippet": "host is created with an empty password ! Please consider switching off the --initialize-insecure option.\n 2026-04-22T15:24:25.205058Z 0 [System] [MY-015018] [Server] MySQL Server Initialization - end."
+  },
+  {
+    "pr_number": 65268,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "-show-origin --name-only --get-regexp remote.origin.url\nRemoving credentials config '/Users/runner/work/_temp/git-credentials-2cbc20b3-5d27-44dd-b2fe-b2ef44460761.config'\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 65338,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "lize-insecure option.\n 2026-04-22T21:56:10.840075Z 0 [System] [MY-015018] [Server] MySQL Server Initialization - end.\n 2026-04-22T21:56:10.893008Z 0 [System] [MY-015015] [Server] MySQL Server - start."
+  },
+  {
+    "pr_number": 65346,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": ": HTTP 403: Resource not accessible by integration (https://api.github.com/repos/pandas-dev/pandas/actions/caches/3932703802)\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 65334,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "kspace/.git.path /github/runner_temp/git-credentials-641602ae-bdd7-4038-8b11-7a62af28c600.config\n[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path"
+  },
+  {
+    "pr_number": 64988,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": ": HTTP 403: Resource not accessible by integration (https://api.github.com/repos/pandas-dev/pandas/actions/caches/3793916116)\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 65175,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "e6e79.config\n[command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/pandas/pandas/.git.path /home/runner/work/_temp/git-credentials-b0dd9aa3-c013-4ced-93db-d04b75ce6e79.config"
+  },
+  {
+    "pr_number": 65201,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "kspace/.git.path /github/runner_temp/git-credentials-c3fd0c0b-1b4b-4833-877e-c2aefdb73e93.config\n[command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path"
+  },
+  {
+    "pr_number": 65196,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": ": HTTP 403: Resource not accessible by integration (https://api.github.com/repos/pandas-dev/pandas/actions/caches/3736928100)\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 65214,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": ": HTTP 403: Resource not accessible by integration (https://api.github.com/repos/pandas-dev/pandas/actions/caches/3734404282)\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 65204,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "lize-insecure option.\n 2026-04-13T08:33:28.295147Z 0 [System] [MY-015018] [Server] MySQL Server Initialization - end.\n 2026-04-13T08:33:28.337580Z 0 [System] [MY-015015] [Server] MySQL Server - start."
+  },
+  {
+    "pr_number": 65202,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "host is created with an empty password ! Please consider switching off the --initialize-insecure option.\n 2026-04-13T08:33:12.336958Z 0 [System] [MY-015018] [Server] MySQL Server Initialization - end."
+  },
+  {
+    "pr_number": 65157,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "aches\nfailed to determine base repo: failed to run git: fatal: not a git repository (or any of the parent directories): .git\n\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 65155,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "aches\nfailed to determine base repo: failed to run git: fatal: not a git repository (or any of the parent directories): .git\n\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 64236,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "aches\nfailed to determine base repo: failed to run git: fatal: not a git repository (or any of the parent directories): .git\n\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 65143,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "aches\nfailed to determine base repo: failed to run git: fatal: not a git repository (or any of the parent directories): .git\n\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 65031,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "aches\nfailed to determine base repo: failed to run git: fatal: not a git repository (or any of the parent directories): .git\n\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  },
+  {
+    "pr_number": 65099,
+    "reason": "信心分低于7",
+    "confidence_score": 0,
+    "raw_log_snippet": "aches\nfailed to determine base repo: failed to run git: fatal: not a git repository (or any of the parent directories): .git\n\n##[error]Process completed with exit code 1.\nCleaning up orphan processes\n"
+  }
+]
